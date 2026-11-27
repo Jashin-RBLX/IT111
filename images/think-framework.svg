@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" width="100%" height="100%">
+  <defs>
+    <filter id="tileShadow" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="700" height="240" rx="14" fill="#f8fafc"/>
+
+  <!-- Title Badge -->
+  <rect x="250" y="16" width="200" height="28" rx="14" fill="#e0e7ff"/>
+  <text x="350" y="35" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#4338ca" letter-spacing="1">BEFORE YOU POST, T.H.I.N.K.</text>
+
+  <!-- Letter T: True -->
+  <g transform="translate(30, 60)" filter="url(#tileShadow)">
+    <rect width="115" height="150" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="57" cy="42" r="24" fill="#eff6ff"/>
+    <text x="57" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="800" fill="#2563eb">T</text>
+    <text x="57" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Is it True?</text>
+    <text x="57" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">Verify facts &amp;</text>
+    <text x="57" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">credible sources</text>
+  </g>
+
+  <!-- Letter H: Helpful -->
+  <g transform="translate(160, 60)" filter="url(#tileShadow)">
+    <rect width="115" height="150" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <circle cx="57" cy="42" r="24" fill="#ecfdf5"/>
+    <text x="57" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="800" fill="#059669">H</text>
+    <text x="57" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Helpful?</text>
+    <text x="57" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">Does it offer value</text>
+    <text x="57" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">or positive advice?</text>
+  </g>
+
+  <!-- Letter I: Inspiring -->
+  <g transform="translate(290, 60)" filter="url(#tileShadow)">
+    <rect width="115" height="150" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+    <circle cx="57" cy="42" r="24" fill="#fffbeb"/>
+    <text x="57" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="800" fill="#d97706">I</text>
+    <text x="57" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Inspiring?</text>
+    <text x="57" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">Encourage others</text>
+    <text x="57" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">and build up</text>
+  </g>
+
+  <!-- Letter N: Necessary -->
+  <g transform="translate(420, 60)" filter="url(#tileShadow)">
+    <rect width="115" height="150" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+    <circle cx="57" cy="42" r="24" fill="#f5f3ff"/>
+    <text x="57" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="800" fill="#7c3aed">N</text>
+    <text x="57" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Necessary?</text>
+    <text x="57" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">Avoid clutter &amp;</text>
+    <text x="57" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">unneeded drama</text>
+  </g>
+
+  <!-- Letter K: Kind -->
+  <g transform="translate(550, 60)" filter="url(#tileShadow)">
+    <rect width="115" height="150" rx="12" fill="#ffffff" stroke="#ec4899" stroke-width="2"/>
+    <circle cx="57" cy="42" r="24" fill="#fdf2f8"/>
+    <text x="57" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="800" fill="#db2777">K</text>
+    <text x="57" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Is it Kind?</text>
+    <text x="57" y="115" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">Empathy over hate;</text>
+    <text x="57" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748b">respect feelings</text>
+  </g>
+</svg>
