@@ -1,228 +1,214 @@
-/* ==========================================================
-   IT 111 - FINAL PROJECT (ULTRA-SIMPLE CSS)
-   Topic 11: Digital Citizenship and Responsible Social Media Use
-   File: style.css
-   
-   Every line in this CSS file is commented so you can explain 
-   exactly what each property does to your teacher!
-   ========================================================== */
-
-/* 1. BASIC RESET & BODY */
 * {
-  margin: 0;                   /* Removes default browser outside spacing */
-  padding: 0;                  /* Removes default browser inside spacing */
-  box-sizing: border-box;      /* Keeps padding inside the box width */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, sans-serif; /* Clean, standard, easy-to-read font */
-  background-color: #f4f6f9;      /* Light gray background for the whole page */
-  color: #333333;                 /* Dark gray text for high contrast and readability */
-  line-height: 1.6;               /* Adds comfortable vertical space between text lines */
+  font-family: Arial, sans-serif;
+  background-color: #f3f7f4;
+  color: #2c3531;
+  line-height: 1.6;
 }
 
-/* 2. CONTAINER (Centers the webpage content) */
 .container {
-  width: 90%;                  /* Uses 90% of screen width on small screens */
-  max-width: 960px;            /* Never grows wider than 960px on big monitors */
-  margin: 0 auto;              /* Centers the container horizontally on the screen */
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
-/* 3. HEADER & NAVIGATION BAR */
 header {
-  background-color: #ffffff;   /* Pure white background for the top bar */
-  border-bottom: 2px solid #0056b3; /* Blue line at the bottom of the header */
-  padding: 15px 0;             /* Top and bottom inner breathing room */
+  background-color: #ffffff;
+  border-bottom: 2px solid #2d6a4f;
+  padding: 15px 0;
 }
 
 .navbar {
-  display: flex;               /* Puts the website title and menu links side-by-side */
-  justify-content: space-between; /* Pushes title to left, menu links to right */
-  align-items: center;         /* Centers them vertically */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo h1 {
-  font-size: 22px;             /* Sets the main site title size */
-  color: #0056b3;              /* Professional blue color */
+  font-size: 22px;
+  color: #2d6a4f;
 }
 
 .logo p {
-  font-size: 13px;             /* Smaller text size for subject name */
-  color: #666666;              /* Medium gray color */
+  font-size: 13px;
+  color: #52796f;
 }
 
 nav ul {
-  display: flex;               /* Puts list items side-by-side horizontally */
-  list-style: none;            /* Removes the bullet points */
-  gap: 10px;                   /* 10px space between each menu link */
+  display: flex;
+  list-style: none;
+  gap: 10px;
 }
 
 nav a {
-  text-decoration: none;       /* Removes the default underline from links */
-  color: #333333;              /* Link text color */
-  font-weight: bold;           /* Makes the menu text bold */
-  padding: 8px 12px;           /* Gives clickable area around the text */
-  border-radius: 4px;          /* Rounds the link corners slightly */
+  text-decoration: none;
+  color: #2c3531;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
 }
 
 nav a:hover,
 nav a.active {
-  background-color: #0056b3;   /* Turns blue when hovered or when active */
-  color: #ffffff;              /* Turns text white when hovered or active */
+  background-color: #2d6a4f;
+  color: #ffffff;
 }
 
-/* 4. BANNER (Welcome Hero & Sub-banners) */
 .banner {
-  background-color: #e6f0fa;   /* Soft light-blue background */
-  padding: 35px 20px;          /* Top/bottom and left/right padding */
-  border-radius: 8px;          /* Smooth rounded corners */
-  margin: 25px 0;              /* Space above and below the banner */
-  text-align: center;          /* Centers text and buttons */
+  background-color: #e6f2eb;
+  padding: 35px 20px;
+  border-radius: 8px;
+  margin: 25px 0;
+  text-align: center;
+  border: 1px solid #cce3d6;
 }
 
 .banner h2 {
-  font-size: 28px;             /* Big title size */
-  color: #0056b3;              /* Blue title */
-  margin-bottom: 10px;         /* Space below the title */
+  font-size: 28px;
+  color: #1b4332;
+  margin-bottom: 10px;
 }
 
 .banner p {
-  font-size: 16px;             /* Readable subtitle size */
-  color: #444444;              /* Dark gray text */
-  margin-bottom: 15px;         /* Space below the paragraph */
+  font-size: 16px;
+  color: #3a5a40;
+  margin-bottom: 15px;
 }
 
-/* 5. BUTTONS */
 .btn {
-  display: inline-block;       /* Allows width, height, and padding on links */
-  text-decoration: none;       /* Removes link underline */
-  padding: 10px 18px;          /* Clickable button size */
-  border-radius: 5px;          /* Rounded button edges */
-  font-weight: bold;           /* Bold text */
-  margin: 5px;                 /* Outer space around buttons */
+  display: inline-block;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 5px;
 }
 
 .btn-blue {
-  background-color: #0056b3;   /* Solid blue button */
-  color: #ffffff;              /* White button text */
+  background-color: #2d6a4f;
+  color: #ffffff;
 }
 
 .btn-blue:hover {
-  background-color: #003d80;   /* Darker blue when mouse hovers over it */
+  background-color: #1b4332;
 }
 
-/* 6. CONTENT SECTIONS & HEADINGS */
 .section {
-  margin: 30px 0;              /* Separates each topic section */
+  margin: 30px 0;
 }
 
 .section-title {
-  text-align: center;          /* Centers the section heading */
-  margin-bottom: 20px;         /* Space below the section heading */
+  text-align: center;
+  margin-bottom: 20px;
 }
 
 .section-title h2 {
-  color: #0056b3;              /* Blue section title */
-  font-size: 24px;             /* Title size */
+  color: #2d6a4f;
+  font-size: 24px;
 }
 
-/* 7. CARDS & GRID */
 .card-grid {
-  display: flex;               /* Puts cards side-by-side */
-  flex-wrap: wrap;             /* Allows cards to wrap to the next line on small screens */
-  gap: 15px;                   /* 15px gap between all cards */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
 .card {
-  flex: 1;                     /* Cards expand equally */
-  min-width: 250px;            /* Cards will never shrink smaller than 250px */
-  background-color: #ffffff;   /* Pure white card background */
-  border: 1px solid #dddddd;   /* Clean light gray outline */
-  border-radius: 6px;          /* Rounded corners */
-  padding: 18px;               /* Space inside the card */
+  flex: 1;
+  min-width: 250px;
+  background-color: #ffffff;
+  border: 1px solid #d8e5dd;
+  border-radius: 6px;
+  padding: 18px;
 }
 
 .card h3, .card h4 {
-  color: #0056b3;              /* Blue heading for cards */
-  margin-bottom: 8px;          /* Space below card heading */
+  color: #2d6a4f;
+  margin-bottom: 8px;
 }
 
-/* 8. TABLE (Social Media Do's and Don'ts) */
 .table-box {
-  overflow-x: auto;            /* Lets table scroll sideways on tiny mobile screens */
-  background-color: #ffffff;   /* White table background */
-  border: 1px solid #cccccc;   /* Border around the table */
-  border-radius: 6px;          /* Rounded table corners */
-  margin: 15px 0;              /* Space above and below table */
+  overflow-x: auto;
+  background-color: #ffffff;
+  border: 1px solid #cce3d6;
+  border-radius: 6px;
+  margin: 15px 0;
 }
 
 table {
-  width: 100%;                 /* Table takes full width of its box */
-  border-collapse: collapse;   /* Merges borders into clean single lines */
-  text-align: left;            /* Left-aligns all table text */
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
 }
 
 th {
-  background-color: #0056b3;   /* Blue background for header row */
-  color: #ffffff;              /* White text for header titles */
-  padding: 12px;               /* Inner space for header cells */
+  background-color: #2d6a4f;
+  color: #ffffff;
+  padding: 12px;
 }
 
 td {
-  padding: 12px;               /* Inner space for standard data cells */
-  border-bottom: 1px solid #eeeeee; /* Light gray dividing line between rows */
+  padding: 12px;
+  border-bottom: 1px solid #e9f2ec;
 }
 
 tr:hover {
-  background-color: #f9fbfd;   /* Subtle highlight when hovering over a table row */
+  background-color: #f4faf6;
 }
 
 .do-text {
-  color: #15803d;              /* Green text for "DO" recommendations */
+  color: #15803d;
   font-weight: bold;
 }
 
 .dont-text {
-  color: #b91c1c;              /* Red text for "DON'T" warnings */
+  color: #b91c1c;
   font-weight: bold;
 }
 
-/* 9. LISTS & BOXES */
 .simple-box {
-  background-color: #ffffff;   /* White background */
-  border: 1px solid #dddddd;   /* Light border */
-  border-radius: 6px;          /* Rounded corners */
-  padding: 20px;               /* Space inside box */
-  margin: 15px 0;              /* Margin outside */
+  background-color: #ffffff;
+  border: 1px solid #d8e5dd;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.simple-box h3 {
+  color: #2d6a4f;
+  margin-bottom: 8px;
 }
 
 .simple-box ul,
 .simple-box ol {
-  padding-left: 25px;          /* Indents bullet points and numbers */
+  padding-left: 25px;
 }
 
 .simple-box li {
-  margin-bottom: 8px;          /* Space between list items */
+  margin-bottom: 8px;
 }
 
-/* 10. FOOTER */
 footer {
-  background-color: #222222;   /* Dark gray / black footer background */
-  color: #ffffff;              /* White footer text */
-  text-align: center;          /* Centers footer text */
-  padding: 20px 0;             /* Vertical padding */
-  margin-top: 40px;            /* Pushes footer away from content */
+  background-color: #1b4332;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 0;
+  margin-top: 40px;
 }
 
 footer p {
-  margin: 5px 0;               /* Small vertical space between footer sentences */
-  font-size: 14px;             /* Standard footer font size */
+  margin: 5px 0;
+  font-size: 14px;
 }
 
-/* 11. MOBILE RESPONSIVENESS */
 @media (max-width: 650px) {
   .navbar {
-    flex-direction: column;    /* Stacks title above menu on mobile phones */
-    gap: 12px;                 /* Space between title and menu */
+    flex-direction: column;
+    gap: 12px;
   }
 }
