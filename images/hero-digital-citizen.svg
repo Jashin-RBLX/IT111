@@ -1,30 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
   <defs>
-    <!-- Off-White to Lavender Canvas -->
+    <!-- Warm Stone Canvas -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FAF7FF"/>
-      <stop offset="100%" stop-color="#C4B5FD"/>
+      <stop offset="0%" stop-color="#F7F5F2"/>
+      <stop offset="100%" stop-color="#E9E4E0"/>
     </linearGradient>
-    <!-- Plum Screen Gradient -->
+    <!-- Deep Navy Screen Gradient -->
     <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6D28D9"/>
-      <stop offset="100%" stop-color="#4C1D95"/>
-    </linearGradient>
-    <!-- Lavender to Plum Shield -->
-    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C4B5FD"/>
-      <stop offset="100%" stop-color="#6D28D9"/>
+      <stop offset="0%" stop-color="#1E3648"/>
+      <stop offset="100%" stop-color="#172A39"/>
     </linearGradient>
     <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2E1065" flood-opacity="0.16"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#172A39" flood-opacity="0.16"/>
     </filter>
   </defs>
 
   <!-- Background Canvas -->
   <rect width="600" height="450" rx="16" fill="url(#bgGrad)"/>
 
+  <!-- Bold Coral-Orange Editorial Circle Behind Laptop (inspired by reference) -->
+  <circle cx="300" cy="225" r="145" fill="#FC563C" opacity="0.9"/>
+
   <!-- Network Connection Nodes -->
-  <g stroke="#6D28D9" stroke-width="2" stroke-dasharray="4 4" opacity="0.3">
+  <g stroke="#6E7575" stroke-width="2" stroke-dasharray="4 4" opacity="0.55">
     <line x1="120" y1="100" x2="300" y2="150" />
     <line x1="480" y1="120" x2="300" y2="150" />
     <line x1="100" y1="320" x2="220" y2="380" />
@@ -32,65 +30,65 @@
   </g>
 
   <!-- Laptop Screen Outer -->
-  <rect x="150" y="130" width="300" height="200" rx="10" fill="#2E1065" filter="url(#cardShadow)"/>
+  <rect x="150" y="130" width="300" height="200" rx="10" fill="#172A39" filter="url(#cardShadow)"/>
   <!-- Screen Display -->
   <rect x="160" y="140" width="280" height="180" rx="6" fill="url(#screenGrad)"/>
 
   <!-- Browser Chrome on Laptop -->
-  <rect x="160" y="140" width="280" height="24" rx="4" fill="#2E1065" opacity="0.55"/>
-  <circle cx="174" cy="152" r="4" fill="#FAF7FF"/>
-  <circle cx="186" cy="152" r="4" fill="#C4B5FD"/>
-  <circle cx="198" cy="152" r="4" fill="#A78BFA"/>
-  <rect x="215" y="146" width="160" height="12" rx="6" fill="#FAF7FF" opacity="0.25"/>
+  <rect x="160" y="140" width="280" height="24" rx="4" fill="#0F1C27" opacity="0.7"/>
+  <circle cx="174" cy="152" r="4" fill="#FC563C"/>
+  <circle cx="186" cy="152" r="4" fill="#E9E4E0"/>
+  <circle cx="198" cy="152" r="4" fill="#6E7575"/>
+  <rect x="215" y="146" width="160" height="12" rx="6" fill="#E9E4E0" opacity="0.22"/>
 
   <!-- Laptop Screen Inner Content -->
-  <rect x="180" y="180" width="100" height="12" rx="4" fill="#FAF7FF" opacity="0.95"/>
-  <rect x="180" y="200" width="140" height="8" rx="3" fill="#C4B5FD" opacity="0.85"/>
-  <rect x="180" y="215" width="120" height="8" rx="3" fill="#C4B5FD" opacity="0.55"/>
-  <rect x="180" y="235" width="75" height="22" rx="6" fill="#C4B5FD"/>
+  <rect x="180" y="180" width="100" height="12" rx="4" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="180" y="200" width="140" height="8" rx="3" fill="#E9E4E0" opacity="0.7"/>
+  <rect x="180" y="215" width="120" height="8" rx="3" fill="#6E7575" opacity="0.7"/>
+  <rect x="180" y="235" width="75" height="22" rx="6" fill="#FC563C"/>
 
   <!-- Profile Card on Screen -->
-  <rect x="330" y="180" width="90" height="90" rx="8" fill="#FAF7FF" opacity="0.14"/>
-  <circle cx="375" cy="210" r="16" fill="#C4B5FD" opacity="0.95"/>
-  <rect x="350" y="235" width="50" height="6" rx="3" fill="#FAF7FF" opacity="0.85"/>
-  <rect x="358" y="247" width="34" height="5" rx="2" fill="#C4B5FD" opacity="0.6"/>
+  <rect x="330" y="180" width="90" height="90" rx="8" fill="#E9E4E0" opacity="0.14"/>
+  <circle cx="375" cy="210" r="16" fill="#FC563C"/>
+  <rect x="350" y="235" width="50" height="6" rx="3" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="358" y="247" width="34" height="5" rx="2" fill="#E9E4E0" opacity="0.6"/>
 
   <!-- Laptop Keyboard Base -->
-  <polygon points="120,330 480,330 510,355 90,355" fill="#4C1D95" filter="url(#cardShadow)"/>
-  <polygon points="125,330 475,330 500,350 100,350" fill="#6D28D9"/>
-  <rect x="260" y="336" width="80" height="10" rx="2" fill="#2E1065"/>
+  <polygon points="120,330 480,330 510,355 90,355" fill="#6E7575" filter="url(#cardShadow)"/>
+  <polygon points="125,330 475,330 500,350 100,350" fill="#172A39"/>
+  <rect x="260" y="336" width="80" height="10" rx="2" fill="#6E7575"/>
 
   <!-- Floating Shield -->
   <g transform="translate(430, 80)" filter="url(#cardShadow)">
-    <path d="M40 0 L75 15 C75 55 40 75 40 75 C40 75 5 55 5 15 Z" fill="url(#shieldGrad)"/>
-    <path d="M26 36 L36 46 L54 26" stroke="#FAF7FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M40 0 L75 15 C75 55 40 75 40 75 C40 75 5 55 5 15 Z" fill="#172A39" stroke="#E9E4E0" stroke-width="2"/>
+    <path d="M26 36 L36 46 L54 26" stroke="#FC563C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </g>
 
   <!-- Floating Chat Bubble -->
   <g transform="translate(70, 75)" filter="url(#cardShadow)">
-    <rect x="0" y="0" width="105" height="55" rx="12" fill="#FAF7FF"/>
-    <polygon points="30,55 45,55 25,70" fill="#FAF7FF"/>
-    <circle cx="28" cy="28" r="5" fill="#6D28D9"/>
-    <circle cx="52" cy="28" r="5" fill="#6D28D9"/>
-    <circle cx="76" cy="28" r="5" fill="#A78BFA"/>
+    <rect x="0" y="0" width="105" height="55" rx="12" fill="#FFFFFF"/>
+    <polygon points="30,55 45,55 25,70" fill="#FFFFFF"/>
+    <circle cx="28" cy="28" r="5" fill="#172A39"/>
+    <circle cx="52" cy="28" r="5" fill="#FC563C"/>
+    <circle cx="76" cy="28" r="5" fill="#6E7575"/>
   </g>
 
   <!-- Floating Heart Bubble -->
   <g transform="translate(80, 260)" filter="url(#cardShadow)">
-    <circle cx="30" cy="30" r="30" fill="#6D28D9"/>
-    <path d="M30 44 C20 34 16 28 16 22 A8 8 0 0 1 30 18 A8 8 0 0 1 44 22 C44 28 40 34 30 44 Z" fill="#C4B5FD"/>
+    <circle cx="30" cy="30" r="30" fill="#172A39"/>
+    <path d="M30 44 C20 34 16 28 16 22 A8 8 0 0 1 30 18 A8 8 0 0 1 44 22 C44 28 40 34 30 44 Z" fill="#FC563C"/>
   </g>
 
   <!-- Floating Globe Icon -->
   <g transform="translate(460, 250)" filter="url(#cardShadow)">
-    <circle cx="35" cy="35" r="32" fill="#4C1D95"/>
-    <ellipse cx="35" cy="35" rx="16" ry="32" fill="none" stroke="#C4B5FD" stroke-width="3"/>
-    <line x1="3" y1="35" x2="67" y2="35" stroke="#C4B5FD" stroke-width="3"/>
-    <line x1="11" y1="20" x2="59" y2="20" stroke="#C4B5FD" stroke-width="2.5"/>
-    <line x1="11" y1="50" x2="59" y2="50" stroke="#C4B5FD" stroke-width="2.5"/>
+    <circle cx="35" cy="35" r="32" fill="#6E7575"/>
+    <ellipse cx="35" cy="35" rx="16" ry="32" fill="none" stroke="#E9E4E0" stroke-width="3"/>
+    <line x1="3" y1="35" x2="67" y2="35" stroke="#E9E4E0" stroke-width="3"/>
+    <line x1="11" y1="20" x2="59" y2="20" stroke="#E9E4E0" stroke-width="2.5"/>
+    <line x1="11" y1="50" x2="59" y2="50" stroke="#E9E4E0" stroke-width="2.5"/>
   </g>
 
   <!-- Bottom Caption Badge -->
-  <rect x="175" y="390" width="250" height="34" rx="17" fill="#6D28D9" filter="url(#cardShadow)"/>
-  <text x="300" y="412" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#FAF7FF">IT 111: Digital Citizenship Hub</text>
+  <rect x="175" y="390" width="250" height="34" rx="17" fill="#172A39" filter="url(#cardShadow)"/>
+  <text x="300" y="412" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#E9E4E0">IT 111: Digital Citizenship Hub</text>
 </svg>

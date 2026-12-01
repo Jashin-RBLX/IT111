@@ -1,9 +1,10 @@
 /* ==========================================================
-   IT 111 - FINAL PROJECT (PLUM + LAVENDER + OFF-WHITE THEME)
+   IT 111 - FINAL PROJECT (VERSION 2: EDITORIAL NAVY & CORAL)
    Topic 11: Digital Citizenship and Responsible Social Media Use
    File: style.css
    
-   Palette: Plum (#6D28D9), Lavender (#C4B5FD), Off-White (#FAF7FF)
+   Palette: Deep Navy (#172A39), Warm Stone (#E9E4E0),
+            Coral-Orange (#FC563C), Slate Gray (#6E7575)
    ========================================================== */
 
 /* Loads modern Google Fonts (Poppins for headings, Inter for body text) */
@@ -19,8 +20,8 @@
 body {
   font-family: 'Inter', "Segoe UI", system-ui, -apple-system, sans-serif; /* Modern, crisp body font */
   font-size: 16px;                /* Comfortable standard reading size */
-  background-color: #FAF7FF;      /* Soft Off-White violet-tinted background */
-  color: #1E1B4B;                 /* Deep indigo-slate text for crisp readability */
+  background-color: #E9E4E0;      /* Warm Stone editorial background */
+  color: #172A39;                 /* Deep Navy text for high contrast */
   line-height: 1.65;              /* Adds comfortable vertical space between text lines */
 }
 
@@ -40,12 +41,12 @@ h1, h2, h3, h4 {
 /* 3. HEADER & NAVIGATION BAR */
 header {
   background-color: #FFFFFF;   /* Crisp white top bar */
-  border-bottom: 3px solid #6D28D9; /* Rich Plum line at bottom */
+  border-bottom: 3px solid #172A39; /* Deep Navy line at bottom */
   padding: 15px 0;             /* Top and bottom inner breathing room */
   position: sticky;            /* Keeps the navigation bar at the top when scrolling */
   top: 0;                      /* Sticks right to the top edge */
   z-index: 100;                /* Keeps header above other elements */
-  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.08); /* Soft plum-tinted shadow */
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.08); /* Soft navy-tinted shadow */
 }
 
 .navbar {
@@ -56,12 +57,12 @@ header {
 
 .logo h1 {
   font-size: 22px;             /* Sets the main site title size */
-  color: #6D28D9;              /* Plum site title */
+  color: #172A39;              /* Deep Navy site title */
 }
 
 .logo p {
   font-size: 13px;             /* Smaller text size for subject name */
-  color: #5B21B6;              /* Soft deep violet subtitle */
+  color: #6E7575;              /* Slate Gray subtitle */
 }
 
 nav ul {
@@ -72,7 +73,7 @@ nav ul {
 
 nav a {
   text-decoration: none;       /* Removes the default underline from links */
-  color: #1E1B4B;              /* Link text color */
+  color: #172A39;              /* Link text color */
   font-weight: 600;            /* Semi-bold for a clean, modern menu look */
   font-size: 15px;             /* Balanced menu text size */
   padding: 8px 14px;           /* Gives clickable area around the text */
@@ -82,19 +83,20 @@ nav a {
 
 nav a:hover,
 nav a.active {
-  background-color: #6D28D9;   /* Plum fill when hovered or active */
-  color: #FAF7FF;              /* Off-White text when hovered or active */
+  background-color: #172A39;   /* Deep Navy fill when hovered or active */
+  color: #FFFFFF;              /* White text when hovered or active */
 }
 
 /* 4. BANNERS & HERO SECTION */
 .banner {
-  background: linear-gradient(135deg, #EDE9FE 0%, #C4B5FD 55%, #FAF7FF 100%); /* Soft Lavender to Off-White gradient */
+  background-color: #F7F5F2;   /* Clean off-stone editorial card surface */
   padding: 38px 28px;          /* Top/bottom and left/right padding */
-  border-radius: 12px;         /* Smooth rounded corners */
+  border-radius: 10px;         /* Smooth rounded corners */
   margin: 25px 0;              /* Space above and below the banner */
   text-align: center;          /* Centers text and buttons */
-  border: 1px solid #C4B5FD;   /* Soft Lavender border */
-  box-shadow: 0 4px 16px rgba(109, 40, 217, 0.10); /* Soft premium shadow */
+  border: 1px solid #D5CFC9;   /* Subtle stone border */
+  border-left: 8px solid #FC563C; /* Bold Coral-Orange editorial accent stripe */
+  box-shadow: 0 4px 16px rgba(23, 42, 57, 0.08); /* Crisp editorial shadow */
 }
 
 .hero-banner {
@@ -116,20 +118,20 @@ nav a.active {
 .hero-image img {
   max-width: 100%;             /* Makes image shrink cleanly on small screens */
   height: auto;                /* Keeps image proportions accurate */
-  border-radius: 10px;         /* Rounds the image corners */
-  border: 2px solid #FFFFFF;   /* Clean white frame around hero illustration */
+  border-radius: 8px;          /* Rounds the image corners */
+  border: 2px solid #172A39;   /* Crisp Deep Navy frame around hero illustration */
 }
 
 .banner h2 {
-  font-size: 36px;             /* Big, balanced title size */
+  font-size: 36px;             /* Big, impactful editorial title size */
   font-weight: 700;            /* Bold Poppins heading */
-  color: #2E1065;              /* Deepest Plum title for crisp contrast on Lavender */
+  color: #172A39;              /* Deep Navy heading */
   margin-bottom: 12px;         /* Space below the title */
 }
 
 .banner p {
   font-size: 16.5px;           /* Readable subtitle size */
-  color: #4C1D95;              /* Rich Plum-violet text */
+  color: #6E7575;              /* Slate Gray subtitle text */
   margin-bottom: 22px;         /* Space below the paragraph */
 }
 
@@ -146,24 +148,24 @@ nav a.active {
 }
 
 .btn-blue {
-  background: linear-gradient(135deg, #6D28D9, #5B21B6); /* Rich Plum gradient button */
-  color: #FAF7FF;              /* Off-White button text */
+  background-color: #172A39;   /* Deep Navy primary button */
+  color: #FFFFFF;              /* White button text */
 }
 
 .btn-blue:hover {
-  background: #4C1D95;         /* Deeper Plum when mouse hovers over it */
-  color: #FFFFFF;              /* Crisp white text */
+  background-color: #FC563C;   /* Turns Vibrant Coral-Orange on hover */
+  color: #FFFFFF;              /* White text */
 }
 
 .btn-outline {
-  background-color: #FFFFFF;   /* Clean white background on Lavender banner */
-  color: #6D28D9;              /* Plum text */
-  border: 2px solid #6D28D9;   /* Plum outline */
+  background-color: transparent; /* Transparent background */
+  color: #FC563C;              /* Coral-Orange text */
+  border: 2px solid #FC563C;   /* Coral-Orange outline */
 }
 
 .btn-outline:hover {
-  background-color: #6D28D9;   /* Fills with Plum on hover */
-  color: #FAF7FF;              /* Off-White text on hover */
+  background-color: #FC563C;   /* Fills with Coral-Orange on hover */
+  color: #FFFFFF;              /* White text on hover */
 }
 
 /* 6. CONTENT SECTIONS & HEADINGS */
@@ -177,14 +179,14 @@ nav a.active {
 }
 
 .section-title h2 {
-  color: #6D28D9;              /* Plum section title */
+  color: #172A39;              /* Deep Navy section title */
   font-size: 26px;             /* Clean section title size */
   font-weight: 700;            /* Bold Poppins heading */
   margin-bottom: 6px;          /* Space below heading */
 }
 
 .section-title p {
-  color: #475569;              /* Calm slate subtitle */
+  color: #6E7575;              /* Slate Gray subtitle */
 }
 
 /* 7. CARDS & GRID */
@@ -197,29 +199,33 @@ nav a.active {
 .card {
   flex: 1;                     /* Cards expand equally */
   min-width: 250px;            /* Cards will never shrink smaller than 250px */
-  background-color: #FFFFFF;   /* Pure white card background on Off-White page */
-  border: 1px solid #C4B5FD;   /* Soft Lavender outline */
-  border-top: 4px solid #6D28D9; /* Plum accent bar on top of each card */
+  background-color: #FFFFFF;   /* Pure white card background on Warm Stone page */
+  border: 1px solid #D5CFC9;   /* Soft stone outline */
+  border-top: 4px solid #FC563C; /* Coral-Orange accent bar on top of each card */
   border-radius: 8px;          /* Rounded corners */
   padding: 20px;               /* Space inside the card */
-  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.06); /* Soft plum-tinted shadow */
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05); /* Soft card shadow */
   transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover lift */
 }
 
 .card:hover {
   transform: translateY(-3px); /* Gently lifts card up when hovered */
-  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.14); /* Stronger plum shadow */
+  box-shadow: 0 6px 16px rgba(23, 42, 57, 0.12); /* Stronger navy-tinted shadow */
 }
 
 .card h3, .card h4 {
-  color: #6D28D9;              /* Plum heading for cards */
+  color: #172A39;              /* Deep Navy heading for cards */
   margin-bottom: 8px;          /* Space below card heading */
+}
+
+.card p {
+  color: #4A5256;              /* Readable dark slate paragraph text */
 }
 
 /* 8. FEATURED IMAGES & SPLIT BOXES */
 .infographic-box {
   background-color: #FFFFFF;   /* White frame around infographic */
-  border: 1px solid #C4B5FD;   /* Soft Lavender border */
+  border: 1px solid #D5CFC9;   /* Soft stone border */
   border-radius: 10px;         /* Rounded corners */
   padding: 15px;               /* Inner frame padding */
   margin-bottom: 20px;         /* Space below infographic */
@@ -257,10 +263,10 @@ nav a.active {
 .table-box {
   overflow-x: auto;            /* Lets table scroll sideways on tiny mobile screens */
   background-color: #FFFFFF;   /* White table background */
-  border: 1px solid #C4B5FD;   /* Soft Lavender border around the table */
+  border: 1px solid #D5CFC9;   /* Stone border around the table */
   border-radius: 8px;          /* Rounded table corners */
   margin: 15px 0;              /* Space above and below table */
-  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.06); /* Soft shadow */
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05); /* Soft shadow */
 }
 
 table {
@@ -270,18 +276,18 @@ table {
 }
 
 th {
-  background: linear-gradient(135deg, #6D28D9, #4C1D95); /* Rich Plum header row */
-  color: #FAF7FF;              /* Off-White text for header titles */
+  background-color: #172A39;   /* Deep Navy background for header row */
+  color: #FFFFFF;              /* White text for header titles */
   padding: 13px;               /* Inner space for header cells */
 }
 
 td {
   padding: 13px;               /* Inner space for standard data cells */
-  border-bottom: 1px solid #EDE9FE; /* Very soft lavender dividing line between rows */
+  border-bottom: 1px solid #E9E4E0; /* Warm Stone dividing line between rows */
 }
 
 tr:hover {
-  background-color: #F5F3FF;   /* Soft lavender highlight when hovering over a table row */
+  background-color: #F7F5F2;   /* Soft off-stone highlight when hovering over a table row */
 }
 
 .do-text {
@@ -290,22 +296,22 @@ tr:hover {
 }
 
 .dont-text {
-  color: #b91c1c;              /* Red text for "DON'T" warnings */
+  color: #FC563C;              /* Coral-Orange warning highlight for "DON'T" */
   font-weight: bold;
 }
 
 /* 10. LISTS & BOXES */
 .simple-box {
   background-color: #FFFFFF;   /* White background */
-  border: 1px solid #C4B5FD;   /* Soft Lavender border */
+  border: 1px solid #D5CFC9;   /* Soft stone border */
   border-radius: 8px;          /* Rounded corners */
   padding: 22px;               /* Space inside box */
   margin: 20px 0;              /* Margin outside */
-  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.06); /* Soft shadow */
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05); /* Soft shadow */
 }
 
 .simple-box h3 {
-  color: #6D28D9;              /* Plum heading inside boxes */
+  color: #172A39;              /* Deep Navy heading inside boxes */
   margin-bottom: 8px;
 }
 
@@ -319,22 +325,22 @@ tr:hover {
 }
 
 .simple-box a {
-  color: #6D28D9;              /* Matches Plum theme for reference links */
+  color: #FC563C;              /* Coral-Orange accent for reference links */
   font-weight: 600;            /* Slightly bold for easy clicking */
 }
 
 .simple-box a:hover {
-  color: #4C1D95;              /* Deepens on hover */
+  color: #172A39;              /* Deepens to Navy on hover */
 }
 
 /* 11. FOOTER */
 footer {
-  background: linear-gradient(135deg, #4C1D95, #2E1065); /* Deep Plum gradient */
-  color: #FAF7FF;              /* Off-White footer text */
+  background-color: #172A39;   /* Deep Navy footer background */
+  color: #E9E4E0;              /* Warm Stone footer text */
   text-align: center;          /* Centers footer text */
   padding: 26px 0;             /* Vertical padding */
   margin-top: 40px;            /* Pushes footer away from content */
-  border-top: 4px solid #C4B5FD; /* Lavender accent line above footer */
+  border-top: 4px solid #FC563C; /* Coral-Orange accent line above footer */
 }
 
 footer p {
@@ -343,7 +349,7 @@ footer p {
 }
 
 footer strong {
-  color: #C4B5FD;              /* Highlights project title in Lavender */
+  color: #FC563C;              /* Highlights project title in Coral-Orange */
 }
 
 /* 12. MOBILE RESPONSIVENESS */
