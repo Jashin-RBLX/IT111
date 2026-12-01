@@ -1,43 +1,33 @@
-<!-- <!DOCTYPE html> tells the browser this document is written in modern HTML5 -->
 <!DOCTYPE html>
 
-<!-- <html lang="en"> is the root container wrapping all code; lang="en" sets the language to English -->
 <html lang="en">
 
-<!-- <head> contains behind-the-scenes settings, metadata, and stylesheet links (not visible on the page) -->
 <head>
-  <!-- <meta charset="UTF-8"> enables standard letters, numbers, and symbols without encoding bugs -->
+  
   <meta charset="UTF-8">
-  <!-- <meta name="viewport"...> makes the webpage scale properly on smartphones and tablets -->
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- <title> sets the text shown on the browser tab for Page 2 -->
   <title>Core Lessons | IT 111 Final Project</title>
 
-  <!-- <link rel="stylesheet"...> connects this HTML page to our external CSS file (style.css) -->
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- <body> contains all the visible content on the webpage -->
 <body>
 
-  <!-- ==================== HEADER & NAVIGATION ==================== -->
-  <!-- <header> is an HTML5 semantic tag for the top bar of the website -->
   <header>
-    <!-- .container centers the content; .navbar uses Flexbox to align logo and menu -->
+    
     <div class="container navbar">
 
-      <!-- Website Logo / Title -->
       <div class="logo">
         <h1>Digital Citizen Hub</h1>
         <p>IT 111: Introduction to Computing</p>
       </div>
 
-      <!-- <nav> is an HTML5 semantic tag specifically for navigation menus -->
       <nav aria-label="Main Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <!-- class="active" highlights "Learn More" because we are currently on Page 2 -->
+          
           <li><a href="content.html" class="active">Learn More</a></li>
           <li><a href="resources.html">Resources</a></li>
         </ul>
@@ -46,28 +36,21 @@
     </div>
   </header>
 
-  <!-- ==================== MAIN CONTENT AREA ==================== -->
-  <!-- <main> is an HTML5 semantic tag wrapping the primary, unique content of this page -->
   <main class="container">
 
-    <!-- SUB-BANNER -->
-    <!-- <section class="banner"> creates the soft sage-green intro banner -->
     <section class="banner">
       <h2>Core Lessons in Digital Citizenship</h2>
       <p>Easy rules and practical habits for everyday social media use.</p>
     </section>
 
-    <!-- SECTION 1: THE 3 CORE RULES (R.E.P.) -->
     <section class="section">
       <div class="section-title">
         <h2>The 3 Core Rules (R.E.P.)</h2>
         <p>A simple framework to remember how to behave on the internet:</p>
       </div>
 
-      <!-- .card-grid arranges the 3 pillar cards side-by-side -->
       <div class="card-grid">
 
-        <!-- Pillar 1: Respect -->
         <div class="card">
           <h3>1. Respect</h3>
           <p>
@@ -75,7 +58,6 @@
           </p>
         </div>
 
-        <!-- Pillar 2: Educate -->
         <div class="card">
           <h3>2. Educate</h3>
           <p>
@@ -83,7 +65,6 @@
           </p>
         </div>
 
-        <!-- Pillar 3: Protect -->
         <div class="card">
           <h3>3. Protect</h3>
           <p>
@@ -94,22 +75,19 @@
       </div>
     </section>
 
-    <!-- SECTION 2: THE T.H.I.N.K. RULE -->
     <section class="section">
       <div class="section-title">
         <h2>The T.H.I.N.K. Rule for Posting</h2>
         <p>Ask yourself these 5 simple questions before clicking "Post":</p>
       </div>
 
-      <!-- Visual Infographic Card for the T.H.I.N.K. Framework -->
       <div class="infographic-box">
-        <!-- <img> displays our visual T.H.I.N.K. guide; alt="..." describes it for accessibility -->
+        
         <img src="images/think-framework.svg" alt="T.H.I.N.K. Framework Infographic: True, Helpful, Inspiring, Necessary, Kind">
       </div>
 
       <div class="card-grid">
-        
-        <!-- &ndash; is an HTML character entity that renders a clean dash (–) -->
+
         <div class="card">
           <h4>T &ndash; Is it True?</h4>
           <p>Did you verify the facts, or is it an unconfirmed rumor?</p>
@@ -138,7 +116,6 @@
       </div>
     </section>
 
-    <!-- SECTION 3: REAL-LIFE STUDENT EXAMPLES -->
     <section class="section">
       <div class="section-title">
         <h2>Real-Life Examples for College Students</h2>
@@ -146,20 +123,18 @@
       </div>
 
       <div class="card-grid">
-        
-        <!-- Situation 1 -->
+
         <div class="card">
           <h4>Situation 1: Class Suspension Rumor</h4>
           <p>
             Someone posts that classes are cancelled without an official memo. 
-            <!-- <br> forces a single line break without starting a new paragraph -->
+            
             <br><br>
-            <!-- <strong> highlights the recommended action in bold -->
+            
             <strong>What to do:</strong> Check the official university portal first before forwarding the message to your group chats.
           </p>
         </div>
 
-        <!-- Situation 2 -->
         <div class="card">
           <h4>Situation 2: Group Study Photos</h4>
           <p>
@@ -169,7 +144,6 @@
           </p>
         </div>
 
-        <!-- Situation 3 -->
         <div class="card">
           <h4>Situation 3: Toxic Online Comments</h4>
           <p>
@@ -182,7 +156,6 @@
       </div>
     </section>
 
-    <!-- SECTION 4: SPOTTING FAKE NEWS (THE S.I.F.T. METHOD) -->
     <section class="section">
       <div class="section-title">
         <h2>How to Spot Fake News (S.I.F.T. Method)</h2>
@@ -212,7 +185,6 @@
       </div>
     </section>
 
-    <!-- SECTION 5: DIGITAL WELLNESS & HEALTHY SCREEN HABITS -->
     <section class="section">
       <div class="section-title">
         <h2>Digital Wellness &amp; Healthy Screen Habits</h2>
@@ -239,8 +211,6 @@
 
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <!-- <footer> is an HTML5 semantic tag for the bottom credits and project info -->
   <footer>
     <div class="container">
       <p><strong>IT 111 – Introduction to Computing (Final Project)</strong></p>

@@ -1,371 +1,349 @@
-/* ==========================================================
-   IT 111 - FINAL PROJECT (VERSION 2: EDITORIAL NAVY & CORAL)
-   Topic 11: Digital Citizenship and Responsible Social Media Use
-   File: style.css
-   
-   Palette: Deep Navy (#172A39), Warm Stone (#E9E4E0),
-            Coral-Orange (#FC563C), Slate Gray (#6E7575)
-   ========================================================== */
-
-/* Loads modern Google Fonts (Poppins for headings, Inter for body text) */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap');
 
-/* 1. BASIC RESET & BODY */
 * {
-  margin: 0;                   /* Removes default browser outside spacing */
-  padding: 0;                  /* Removes default browser inside spacing */
-  box-sizing: border-box;      /* Keeps padding inside the box width */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  font-family: 'Inter', "Segoe UI", system-ui, -apple-system, sans-serif; /* Modern, crisp body font */
-  font-size: 16px;                /* Comfortable standard reading size */
-  background-color: #E9E4E0;      /* Warm Stone editorial background */
-  color: #172A39;                 /* Deep Navy text for high contrast */
-  line-height: 1.65;              /* Adds comfortable vertical space between text lines */
+  font-family: 'Inter', "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  background-color: #E9E4E0;
+  color: #172A39;
+  line-height: 1.65;
 }
 
 h1, h2, h3, h4 {
-  font-family: 'Poppins', "Segoe UI", system-ui, sans-serif; /* Clean geometric heading font */
-  line-height: 1.3;               /* Tighter line height for neat titles */
-  letter-spacing: -0.3px;         /* Subtle modern spacing between heading letters */
+  font-family: 'Poppins', "Segoe UI", system-ui, sans-serif;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
 }
 
-/* 2. CONTAINER (Centers the webpage content) */
 .container {
-  width: 90%;                  /* Uses 90% of screen width on small screens */
-  max-width: 980px;            /* Never grows wider than 980px on big monitors */
-  margin: 0 auto;              /* Centers the container horizontally on the screen */
+  width: 90%;
+  max-width: 980px;
+  margin: 0 auto;
 }
 
-/* 3. HEADER & NAVIGATION BAR */
 header {
-  background-color: #FFFFFF;   /* Crisp white top bar */
-  border-bottom: 3px solid #172A39; /* Deep Navy line at bottom */
-  padding: 15px 0;             /* Top and bottom inner breathing room */
-  position: sticky;            /* Keeps the navigation bar at the top when scrolling */
-  top: 0;                      /* Sticks right to the top edge */
-  z-index: 100;                /* Keeps header above other elements */
-  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.08); /* Soft navy-tinted shadow */
+  background-color: #FFFFFF;
+  border-bottom: 3px solid #172A39;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.08);
 }
 
 .navbar {
-  display: flex;               /* Puts the website title and menu links side-by-side */
-  justify-content: space-between; /* Pushes title to left, menu links to right */
-  align-items: center;         /* Centers them vertically */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo h1 {
-  font-size: 22px;             /* Sets the main site title size */
-  color: #172A39;              /* Deep Navy site title */
+  font-size: 22px;
+  color: #172A39;
 }
 
 .logo p {
-  font-size: 13px;             /* Smaller text size for subject name */
-  color: #6E7575;              /* Slate Gray subtitle */
+  font-size: 13px;
+  color: #6E7575;
 }
 
 nav ul {
-  display: flex;               /* Puts list items side-by-side horizontally */
-  list-style: none;            /* Removes the bullet points */
-  gap: 10px;                   /* 10px space between each menu link */
+  display: flex;
+  list-style: none;
+  gap: 10px;
 }
 
 nav a {
-  text-decoration: none;       /* Removes the default underline from links */
-  color: #172A39;              /* Link text color */
-  font-weight: 600;            /* Semi-bold for a clean, modern menu look */
-  font-size: 15px;             /* Balanced menu text size */
-  padding: 8px 14px;           /* Gives clickable area around the text */
-  border-radius: 6px;          /* Rounds the link corners slightly */
-  transition: 0.2s ease;       /* Smooth color fade on hover */
+  text-decoration: none;
+  color: #172A39;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.2s ease;
 }
 
 nav a:hover,
 nav a.active {
-  background-color: #172A39;   /* Deep Navy fill when hovered or active */
-  color: #FFFFFF;              /* White text when hovered or active */
+  background-color: #172A39;
+  color: #FFFFFF;
 }
 
-/* 4. BANNERS & HERO SECTION */
 .banner {
-  background-color: #F7F5F2;   /* Clean off-stone editorial card surface */
-  padding: 38px 28px;          /* Top/bottom and left/right padding */
-  border-radius: 10px;         /* Smooth rounded corners */
-  margin: 25px 0;              /* Space above and below the banner */
-  text-align: center;          /* Centers text and buttons */
-  border: 1px solid #D5CFC9;   /* Subtle stone border */
-  border-left: 8px solid #FC563C; /* Bold Coral-Orange editorial accent stripe */
-  box-shadow: 0 4px 16px rgba(23, 42, 57, 0.08); /* Crisp editorial shadow */
+  background-color: #F7F5F2;
+  padding: 38px 28px;
+  border-radius: 10px;
+  margin: 25px 0;
+  text-align: center;
+  border: 1px solid #D5CFC9;
+  border-left: 8px solid #FC563C;
+  box-shadow: 0 4px 16px rgba(23, 42, 57, 0.08);
 }
 
 .hero-banner {
-  display: flex;               /* Places hero text on left and image on right */
-  align-items: center;         /* Centers text and image vertically */
-  gap: 30px;                   /* Space between text and image */
-  text-align: left;            /* Left-aligns hero text for cleaner reading */
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  text-align: left;
 }
 
 .hero-text {
-  flex: 1.2;                   /* Text column takes slightly more width */
+  flex: 1.2;
 }
 
 .hero-image {
-  flex: 0.8;                   /* Image column width */
-  text-align: center;          /* Centers image inside its column */
+  flex: 0.8;
+  text-align: center;
 }
 
 .hero-image img {
-  max-width: 100%;             /* Makes image shrink cleanly on small screens */
-  height: auto;                /* Keeps image proportions accurate */
-  border-radius: 8px;          /* Rounds the image corners */
-  border: 2px solid #172A39;   /* Crisp Deep Navy frame around hero illustration */
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #172A39;
 }
 
 .banner h2 {
-  font-size: 36px;             /* Big, impactful editorial title size */
-  font-weight: 700;            /* Bold Poppins heading */
-  color: #172A39;              /* Deep Navy heading */
-  margin-bottom: 12px;         /* Space below the title */
+  font-size: 36px;
+  font-weight: 700;
+  color: #172A39;
+  margin-bottom: 12px;
 }
 
 .banner p {
-  font-size: 16.5px;           /* Readable subtitle size */
-  color: #6E7575;              /* Slate Gray subtitle text */
-  margin-bottom: 22px;         /* Space below the paragraph */
+  font-size: 16.5px;
+  color: #6E7575;
+  margin-bottom: 22px;
 }
 
-/* 5. BUTTONS */
 .btn {
-  display: inline-block;       /* Allows width, height, and padding on links */
-  text-decoration: none;       /* Removes link underline */
-  padding: 11px 20px;          /* Clickable button size */
-  border-radius: 6px;          /* Rounded button edges */
-  font-weight: 600;            /* Clean semi-bold button label */
-  font-size: 15px;             /* Crisp button text size */
-  margin: 4px 8px 4px 0;       /* Outer space around buttons */
-  transition: 0.2s ease;       /* Smooth hover animation */
+  display: inline-block;
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 15px;
+  margin: 4px 8px 4px 0;
+  transition: 0.2s ease;
 }
 
 .btn-blue {
-  background-color: #172A39;   /* Deep Navy primary button */
-  color: #FFFFFF;              /* White button text */
+  background-color: #172A39;
+  color: #FFFFFF;
 }
 
 .btn-blue:hover {
-  background-color: #FC563C;   /* Turns Vibrant Coral-Orange on hover */
-  color: #FFFFFF;              /* White text */
+  background-color: #FC563C;
+  color: #FFFFFF;
 }
 
 .btn-outline {
-  background-color: transparent; /* Transparent background */
-  color: #FC563C;              /* Coral-Orange text */
-  border: 2px solid #FC563C;   /* Coral-Orange outline */
+  background-color: transparent;
+  color: #FC563C;
+  border: 2px solid #FC563C;
 }
 
 .btn-outline:hover {
-  background-color: #FC563C;   /* Fills with Coral-Orange on hover */
-  color: #FFFFFF;              /* White text on hover */
+  background-color: #FC563C;
+  color: #FFFFFF;
 }
 
-/* 6. CONTENT SECTIONS & HEADINGS */
 .section {
-  margin: 35px 0;              /* Separates each topic section */
+  margin: 35px 0;
 }
 
 .section-title {
-  text-align: center;          /* Centers the section heading */
-  margin-bottom: 22px;         /* Space below the section heading */
+  text-align: center;
+  margin-bottom: 22px;
 }
 
 .section-title h2 {
-  color: #172A39;              /* Deep Navy section title */
-  font-size: 26px;             /* Clean section title size */
-  font-weight: 700;            /* Bold Poppins heading */
-  margin-bottom: 6px;          /* Space below heading */
+  color: #172A39;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
 }
 
 .section-title p {
-  color: #6E7575;              /* Slate Gray subtitle */
+  color: #6E7575;
 }
 
-/* 7. CARDS & GRID */
 .card-grid {
-  display: flex;               /* Puts cards side-by-side */
-  flex-wrap: wrap;             /* Allows cards to wrap to the next line on small screens */
-  gap: 16px;                   /* 16px gap between all cards */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 .card {
-  flex: 1;                     /* Cards expand equally */
-  min-width: 250px;            /* Cards will never shrink smaller than 250px */
-  background-color: #FFFFFF;   /* Pure white card background on Warm Stone page */
-  border: 1px solid #D5CFC9;   /* Soft stone outline */
-  border-top: 4px solid #FC563C; /* Coral-Orange accent bar on top of each card */
-  border-radius: 8px;          /* Rounded corners */
-  padding: 20px;               /* Space inside the card */
-  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05); /* Soft card shadow */
-  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover lift */
+  flex: 1;
+  min-width: 250px;
+  background-color: #FFFFFF;
+  border: 1px solid #D5CFC9;
+  border-top: 4px solid #FC563C;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .card:hover {
-  transform: translateY(-3px); /* Gently lifts card up when hovered */
-  box-shadow: 0 6px 16px rgba(23, 42, 57, 0.12); /* Stronger navy-tinted shadow */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(23, 42, 57, 0.12);
 }
 
 .card h3, .card h4 {
-  color: #172A39;              /* Deep Navy heading for cards */
-  margin-bottom: 8px;          /* Space below card heading */
+  color: #172A39;
+  margin-bottom: 8px;
 }
 
 .card p {
-  color: #4A5256;              /* Readable dark slate paragraph text */
+  color: #4A5256;
 }
 
-/* 8. FEATURED IMAGES & SPLIT BOXES */
 .infographic-box {
-  background-color: #FFFFFF;   /* White frame around infographic */
-  border: 1px solid #D5CFC9;   /* Soft stone border */
-  border-radius: 10px;         /* Rounded corners */
-  padding: 15px;               /* Inner frame padding */
-  margin-bottom: 20px;         /* Space below infographic */
-  text-align: center;          /* Centers the image */
+  background-color: #FFFFFF;
+  border: 1px solid #D5CFC9;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
 .infographic-box img {
-  max-width: 100%;             /* Scales image to fit any screen */
-  height: auto;                /* Keeps proportions */
-  border-radius: 8px;          /* Rounded corners */
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 
 .split-box {
-  display: flex;               /* Puts checklist on left and image on right */
-  align-items: center;         /* Vertically centers both sides */
-  gap: 25px;                   /* Space between checklist and image */
+  display: flex;
+  align-items: center;
+  gap: 25px;
 }
 
 .split-text {
-  flex: 1.2;                   /* Text column width */
+  flex: 1.2;
 }
 
 .split-image {
-  flex: 0.8;                   /* Image column width */
-  text-align: center;          /* Centers the image */
+  flex: 0.8;
+  text-align: center;
 }
 
 .split-image img {
-  max-width: 100%;             /* Responsive image width */
-  height: auto;                /* Keeps proportions */
-  border-radius: 8px;          /* Rounded image corners */
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 
-/* 9. TABLE (Social Media Do's and Don'ts) */
 .table-box {
-  overflow-x: auto;            /* Lets table scroll sideways on tiny mobile screens */
-  background-color: #FFFFFF;   /* White table background */
-  border: 1px solid #D5CFC9;   /* Stone border around the table */
-  border-radius: 8px;          /* Rounded table corners */
-  margin: 15px 0;              /* Space above and below table */
-  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05); /* Soft shadow */
+  overflow-x: auto;
+  background-color: #FFFFFF;
+  border: 1px solid #D5CFC9;
+  border-radius: 8px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05);
 }
 
 table {
-  width: 100%;                 /* Table takes full width of its box */
-  border-collapse: collapse;   /* Merges borders into clean single lines */
-  text-align: left;            /* Left-aligns all table text */
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
 }
 
 th {
-  background-color: #172A39;   /* Deep Navy background for header row */
-  color: #FFFFFF;              /* White text for header titles */
-  padding: 13px;               /* Inner space for header cells */
+  background-color: #172A39;
+  color: #FFFFFF;
+  padding: 13px;
 }
 
 td {
-  padding: 13px;               /* Inner space for standard data cells */
-  border-bottom: 1px solid #E9E4E0; /* Warm Stone dividing line between rows */
+  padding: 13px;
+  border-bottom: 1px solid #E9E4E0;
 }
 
 tr:hover {
-  background-color: #F7F5F2;   /* Soft off-stone highlight when hovering over a table row */
+  background-color: #F7F5F2;
 }
 
 .do-text {
-  color: #15803d;              /* Clear semantic green for "DO" recommendations */
+  color: #15803d;
   font-weight: bold;
 }
 
 .dont-text {
-  color: #FC563C;              /* Coral-Orange warning highlight for "DON'T" */
+  color: #FC563C;
   font-weight: bold;
 }
 
-/* 10. LISTS & BOXES */
 .simple-box {
-  background-color: #FFFFFF;   /* White background */
-  border: 1px solid #D5CFC9;   /* Soft stone border */
-  border-radius: 8px;          /* Rounded corners */
-  padding: 22px;               /* Space inside box */
-  margin: 20px 0;              /* Margin outside */
-  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05); /* Soft shadow */
+  background-color: #FFFFFF;
+  border: 1px solid #D5CFC9;
+  border-radius: 8px;
+  padding: 22px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(23, 42, 57, 0.05);
 }
 
 .simple-box h3 {
-  color: #172A39;              /* Deep Navy heading inside boxes */
+  color: #172A39;
   margin-bottom: 8px;
 }
 
 .simple-box ul,
 .simple-box ol {
-  padding-left: 25px;          /* Indents bullet points and numbers */
+  padding-left: 25px;
 }
 
 .simple-box li {
-  margin-bottom: 8px;          /* Space between list items */
+  margin-bottom: 8px;
 }
 
 .simple-box a {
-  color: #FC563C;              /* Coral-Orange accent for reference links */
-  font-weight: 600;            /* Slightly bold for easy clicking */
+  color: #FC563C;
+  font-weight: 600;
 }
 
 .simple-box a:hover {
-  color: #172A39;              /* Deepens to Navy on hover */
+  color: #172A39;
 }
 
-/* 11. FOOTER */
 footer {
-  background-color: #172A39;   /* Deep Navy footer background */
-  color: #E9E4E0;              /* Warm Stone footer text */
-  text-align: center;          /* Centers footer text */
-  padding: 26px 0;             /* Vertical padding */
-  margin-top: 40px;            /* Pushes footer away from content */
-  border-top: 4px solid #FC563C; /* Coral-Orange accent line above footer */
+  background-color: #172A39;
+  color: #E9E4E0;
+  text-align: center;
+  padding: 26px 0;
+  margin-top: 40px;
+  border-top: 4px solid #FC563C;
 }
 
 footer p {
-  margin: 5px 0;               /* Small vertical space between footer sentences */
-  font-size: 14px;             /* Standard footer font size */
+  margin: 5px 0;
+  font-size: 14px;
 }
 
 footer strong {
-  color: #FC563C;              /* Highlights project title in Coral-Orange */
+  color: #FC563C;
 }
 
-/* 12. MOBILE RESPONSIVENESS */
 @media (max-width: 700px) {
   .navbar {
-    flex-direction: column;    /* Stacks title above menu on mobile phones */
-    gap: 12px;                 /* Space between title and menu */
+    flex-direction: column;
+    gap: 12px;
   }
 
   .hero-banner,
   .split-box {
-    flex-direction: column;    /* Stacks text and images vertically on phones */
-    text-align: center;        /* Centers text on mobile */
+    flex-direction: column;
+    text-align: center;
   }
 
   .banner h2 {
-    font-size: 28px;           /* Scales banner title cleanly on mobile screens */
+    font-size: 28px;
   }
 }
