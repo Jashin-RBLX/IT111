@@ -1,9 +1,9 @@
 /* ==========================================================
-   IT 111 - FINAL PROJECT (EMERALD & LIME GRADIENT THEME)
+   IT 111 - FINAL PROJECT (PLUM + LAVENDER + OFF-WHITE THEME)
    Topic 11: Digital Citizenship and Responsible Social Media Use
    File: style.css
    
-   Palette: #FFFDEE, #E2FBCE, #E3EF26, #076653, #0C342C, #06231D
+   Palette: Plum (#6D28D9), Lavender (#C4B5FD), Off-White (#FAF7FF)
    ========================================================== */
 
 /* Loads modern Google Fonts (Poppins for headings, Inter for body text) */
@@ -19,8 +19,8 @@
 body {
   font-family: 'Inter', "Segoe UI", system-ui, -apple-system, sans-serif; /* Modern, crisp body font */
   font-size: 16px;                /* Comfortable standard reading size */
-  background-color: #f6faee;      /* Soft cream-mint tinted background */
-  color: #06231D;                 /* Deepest pine text for crisp readability */
+  background-color: #FAF7FF;      /* Soft Off-White violet-tinted background */
+  color: #1E1B4B;                 /* Deep indigo-slate text for crisp readability */
   line-height: 1.65;              /* Adds comfortable vertical space between text lines */
 }
 
@@ -39,13 +39,13 @@ h1, h2, h3, h4 {
 
 /* 3. HEADER & NAVIGATION BAR */
 header {
-  background-color: #FFFDEE;   /* Warm cream-ivory top bar */
-  border-bottom: 3px solid #076653; /* Rich emerald teal line at bottom */
+  background-color: #FFFFFF;   /* Crisp white top bar */
+  border-bottom: 3px solid #6D28D9; /* Rich Plum line at bottom */
   padding: 15px 0;             /* Top and bottom inner breathing room */
   position: sticky;            /* Keeps the navigation bar at the top when scrolling */
   top: 0;                      /* Sticks right to the top edge */
   z-index: 100;                /* Keeps header above other elements */
-  box-shadow: 0 2px 8px rgba(6, 35, 29, 0.08); /* Soft shadow under header */
+  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.08); /* Soft plum-tinted shadow */
 }
 
 .navbar {
@@ -56,12 +56,12 @@ header {
 
 .logo h1 {
   font-size: 22px;             /* Sets the main site title size */
-  color: #076653;              /* Rich emerald teal color */
+  color: #6D28D9;              /* Plum site title */
 }
 
 .logo p {
   font-size: 13px;             /* Smaller text size for subject name */
-  color: #0C342C;              /* Deep forest green color */
+  color: #5B21B6;              /* Soft deep violet subtitle */
 }
 
 nav ul {
@@ -72,7 +72,7 @@ nav ul {
 
 nav a {
   text-decoration: none;       /* Removes the default underline from links */
-  color: #06231D;              /* Link text color */
+  color: #1E1B4B;              /* Link text color */
   font-weight: 600;            /* Semi-bold for a clean, modern menu look */
   font-size: 15px;             /* Balanced menu text size */
   padding: 8px 14px;           /* Gives clickable area around the text */
@@ -82,19 +82,19 @@ nav a {
 
 nav a:hover,
 nav a.active {
-  background: linear-gradient(135deg, #076653, #0C342C); /* Gradient 4 emerald-forest fill */
-  color: #E3EF26;              /* Electric lime text when hovered or active */
+  background-color: #6D28D9;   /* Plum fill when hovered or active */
+  color: #FAF7FF;              /* Off-White text when hovered or active */
 }
 
 /* 4. BANNERS & HERO SECTION */
 .banner {
-  background: linear-gradient(135deg, #076653 0%, #0C342C 60%, #06231D 100%); /* Gradient 4 */
+  background: linear-gradient(135deg, #EDE9FE 0%, #C4B5FD 55%, #FAF7FF 100%); /* Soft Lavender to Off-White gradient */
   padding: 38px 28px;          /* Top/bottom and left/right padding */
   border-radius: 12px;         /* Smooth rounded corners */
   margin: 25px 0;              /* Space above and below the banner */
   text-align: center;          /* Centers text and buttons */
-  border: 1px solid #0C342C;   /* Deep forest border */
-  box-shadow: 0 6px 18px rgba(6, 35, 29, 0.18); /* Rich dark pine shadow */
+  border: 1px solid #C4B5FD;   /* Soft Lavender border */
+  box-shadow: 0 4px 16px rgba(109, 40, 217, 0.10); /* Soft premium shadow */
 }
 
 .hero-banner {
@@ -117,19 +117,19 @@ nav a.active {
   max-width: 100%;             /* Makes image shrink cleanly on small screens */
   height: auto;                /* Keeps image proportions accurate */
   border-radius: 10px;         /* Rounds the image corners */
-  border: 2px solid #E2FBCE;   /* Soft mint frame around hero illustration */
+  border: 2px solid #FFFFFF;   /* Clean white frame around hero illustration */
 }
 
 .banner h2 {
-  font-size: 36px;             /* Big, balanced title size after removing 101 */
+  font-size: 36px;             /* Big, balanced title size */
   font-weight: 700;            /* Bold Poppins heading */
-  color: #FFFDEE;              /* Warm cream-ivory title */
+  color: #2E1065;              /* Deepest Plum title for crisp contrast on Lavender */
   margin-bottom: 12px;         /* Space below the title */
 }
 
 .banner p {
   font-size: 16.5px;           /* Readable subtitle size */
-  color: #E2FBCE;              /* Soft mint-green subtitle text */
+  color: #4C1D95;              /* Rich Plum-violet text */
   margin-bottom: 22px;         /* Space below the paragraph */
 }
 
@@ -146,24 +146,24 @@ nav a.active {
 }
 
 .btn-blue {
-  background: linear-gradient(135deg, #E3EF26, #E2FBCE); /* Gradient 1/2 electric lime-mint */
-  color: #06231D;              /* Deepest pine text for strong contrast */
+  background: linear-gradient(135deg, #6D28D9, #5B21B6); /* Rich Plum gradient button */
+  color: #FAF7FF;              /* Off-White button text */
 }
 
 .btn-blue:hover {
-  background: #FFFDEE;         /* Brightens to cream-ivory on hover */
-  color: #06231D;              /* Deep pine text */
+  background: #4C1D95;         /* Deeper Plum when mouse hovers over it */
+  color: #FFFFFF;              /* Crisp white text */
 }
 
 .btn-outline {
-  background-color: transparent; /* Transparent background on dark banner */
-  color: #E3EF26;              /* Electric lime text */
-  border: 2px solid #E3EF26;   /* Electric lime outline */
+  background-color: #FFFFFF;   /* Clean white background on Lavender banner */
+  color: #6D28D9;              /* Plum text */
+  border: 2px solid #6D28D9;   /* Plum outline */
 }
 
 .btn-outline:hover {
-  background-color: #E3EF26;   /* Fills with electric lime on hover */
-  color: #06231D;              /* Deep pine text on hover */
+  background-color: #6D28D9;   /* Fills with Plum on hover */
+  color: #FAF7FF;              /* Off-White text on hover */
 }
 
 /* 6. CONTENT SECTIONS & HEADINGS */
@@ -177,14 +177,14 @@ nav a.active {
 }
 
 .section-title h2 {
-  color: #076653;              /* Rich emerald teal section title */
+  color: #6D28D9;              /* Plum section title */
   font-size: 26px;             /* Clean section title size */
   font-weight: 700;            /* Bold Poppins heading */
   margin-bottom: 6px;          /* Space below heading */
 }
 
 .section-title p {
-  color: #0C342C;              /* Deep forest subtitle */
+  color: #475569;              /* Calm slate subtitle */
 }
 
 /* 7. CARDS & GRID */
@@ -197,29 +197,29 @@ nav a.active {
 .card {
   flex: 1;                     /* Cards expand equally */
   min-width: 250px;            /* Cards will never shrink smaller than 250px */
-  background-color: #ffffff;   /* Pure white card background */
-  border: 1px solid #d5e6d9;   /* Clean soft mint-gray outline */
-  border-top: 4px solid #076653; /* Emerald teal accent bar on top of each card */
+  background-color: #FFFFFF;   /* Pure white card background on Off-White page */
+  border: 1px solid #C4B5FD;   /* Soft Lavender outline */
+  border-top: 4px solid #6D28D9; /* Plum accent bar on top of each card */
   border-radius: 8px;          /* Rounded corners */
   padding: 20px;               /* Space inside the card */
-  box-shadow: 0 2px 6px rgba(6, 35, 29, 0.05); /* Soft card shadow */
+  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.06); /* Soft plum-tinted shadow */
   transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover lift */
 }
 
 .card:hover {
   transform: translateY(-3px); /* Gently lifts card up when hovered */
-  box-shadow: 0 6px 16px rgba(7, 102, 83, 0.14); /* Emerald-tinted shadow */
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.14); /* Stronger plum shadow */
 }
 
 .card h3, .card h4 {
-  color: #076653;              /* Emerald teal heading for cards */
+  color: #6D28D9;              /* Plum heading for cards */
   margin-bottom: 8px;          /* Space below card heading */
 }
 
 /* 8. FEATURED IMAGES & SPLIT BOXES */
 .infographic-box {
-  background-color: #ffffff;   /* White frame around infographic */
-  border: 1px solid #d5e6d9;   /* Soft mint-gray border */
+  background-color: #FFFFFF;   /* White frame around infographic */
+  border: 1px solid #C4B5FD;   /* Soft Lavender border */
   border-radius: 10px;         /* Rounded corners */
   padding: 15px;               /* Inner frame padding */
   margin-bottom: 20px;         /* Space below infographic */
@@ -256,11 +256,11 @@ nav a.active {
 /* 9. TABLE (Social Media Do's and Don'ts) */
 .table-box {
   overflow-x: auto;            /* Lets table scroll sideways on tiny mobile screens */
-  background-color: #ffffff;   /* White table background */
-  border: 1px solid #c5dccb;   /* Clean mint-slate border around the table */
+  background-color: #FFFFFF;   /* White table background */
+  border: 1px solid #C4B5FD;   /* Soft Lavender border around the table */
   border-radius: 8px;          /* Rounded table corners */
   margin: 15px 0;              /* Space above and below table */
-  box-shadow: 0 2px 6px rgba(6, 35, 29, 0.05); /* Soft shadow */
+  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.06); /* Soft shadow */
 }
 
 table {
@@ -270,22 +270,22 @@ table {
 }
 
 th {
-  background: linear-gradient(135deg, #076653, #0C342C); /* Gradient 4 header row */
-  color: #FFFDEE;              /* Warm cream text for header titles */
+  background: linear-gradient(135deg, #6D28D9, #4C1D95); /* Rich Plum header row */
+  color: #FAF7FF;              /* Off-White text for header titles */
   padding: 13px;               /* Inner space for header cells */
 }
 
 td {
   padding: 13px;               /* Inner space for standard data cells */
-  border-bottom: 1px solid #e6f0e8; /* Light mint dividing line between rows */
+  border-bottom: 1px solid #EDE9FE; /* Very soft lavender dividing line between rows */
 }
 
 tr:hover {
-  background-color: #f0f9e8;   /* Soft mint-lime highlight when hovering over a table row */
+  background-color: #F5F3FF;   /* Soft lavender highlight when hovering over a table row */
 }
 
 .do-text {
-  color: #076653;              /* Emerald teal for "DO" recommendations */
+  color: #15803d;              /* Clear semantic green for "DO" recommendations */
   font-weight: bold;
 }
 
@@ -296,16 +296,16 @@ tr:hover {
 
 /* 10. LISTS & BOXES */
 .simple-box {
-  background-color: #ffffff;   /* White background */
-  border: 1px solid #d5e6d9;   /* Light mint-gray border */
+  background-color: #FFFFFF;   /* White background */
+  border: 1px solid #C4B5FD;   /* Soft Lavender border */
   border-radius: 8px;          /* Rounded corners */
   padding: 22px;               /* Space inside box */
   margin: 20px 0;              /* Margin outside */
-  box-shadow: 0 2px 6px rgba(6, 35, 29, 0.05); /* Soft shadow */
+  box-shadow: 0 2px 8px rgba(109, 40, 217, 0.06); /* Soft shadow */
 }
 
 .simple-box h3 {
-  color: #076653;              /* Emerald teal heading inside boxes */
+  color: #6D28D9;              /* Plum heading inside boxes */
   margin-bottom: 8px;
 }
 
@@ -319,22 +319,22 @@ tr:hover {
 }
 
 .simple-box a {
-  color: #076653;              /* Matches Emerald Teal theme for reference links */
+  color: #6D28D9;              /* Matches Plum theme for reference links */
   font-weight: 600;            /* Slightly bold for easy clicking */
 }
 
 .simple-box a:hover {
-  color: #0C342C;              /* Deepens on hover */
+  color: #4C1D95;              /* Deepens on hover */
 }
 
 /* 11. FOOTER */
 footer {
-  background: linear-gradient(135deg, #0C342C, #06231D); /* Deep forest-to-pine gradient */
-  color: #E2FBCE;              /* Soft mint footer text */
+  background: linear-gradient(135deg, #4C1D95, #2E1065); /* Deep Plum gradient */
+  color: #FAF7FF;              /* Off-White footer text */
   text-align: center;          /* Centers footer text */
   padding: 26px 0;             /* Vertical padding */
   margin-top: 40px;            /* Pushes footer away from content */
-  border-top: 3px solid #E3EF26; /* Electric lime accent line above footer */
+  border-top: 4px solid #C4B5FD; /* Lavender accent line above footer */
 }
 
 footer p {
@@ -343,7 +343,7 @@ footer p {
 }
 
 footer strong {
-  color: #E3EF26;              /* Highlights project title in electric lime */
+  color: #C4B5FD;              /* Highlights project title in Lavender */
 }
 
 /* 12. MOBILE RESPONSIVENESS */

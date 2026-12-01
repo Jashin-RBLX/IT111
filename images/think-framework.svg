@@ -1,40 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="100%" height="100%">
   <defs>
-    <!-- Soft Mint to Cream Canvas -->
+    <!-- Off-White to Lavender Canvas -->
     <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E2FBCE"/>
-      <stop offset="100%" stop-color="#FFFDEE"/>
+      <stop offset="0%" stop-color="#FAF7FF"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
-    <!-- Gradient 1: Cream to Electric Lime -->
     <linearGradient id="gradT" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFDEE"/>
-      <stop offset="100%" stop-color="#E3EF26"/>
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
     </linearGradient>
-    <!-- Gradient 2: Soft Mint to Electric Lime to Emerald -->
     <linearGradient id="gradH" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E2FBCE"/>
-      <stop offset="50%" stop-color="#E3EF26"/>
-      <stop offset="100%" stop-color="#076653"/>
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
-    <!-- Gradient 3: Electric Lime to Emerald to Forest -->
     <linearGradient id="gradI" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E3EF26"/>
-      <stop offset="55%" stop-color="#076653"/>
-      <stop offset="100%" stop-color="#0C342C"/>
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
     </linearGradient>
-    <!-- Gradient 4: Emerald to Forest to Darkest Pine -->
     <linearGradient id="gradN" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#076653"/>
-      <stop offset="55%" stop-color="#0C342C"/>
-      <stop offset="100%" stop-color="#06231D"/>
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
     </linearGradient>
-    <!-- Deep Pine to Emerald -->
     <linearGradient id="gradK" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0C342C"/>
-      <stop offset="100%" stop-color="#06231D"/>
+      <stop offset="0%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#2E1065"/>
     </linearGradient>
     <filter id="tileShadow" x="-8%" y="-8%" width="116%" height="122%">
-      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#06231D" flood-opacity="0.14"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2E1065" flood-opacity="0.12"/>
     </filter>
   </defs>
 
@@ -42,66 +34,66 @@
   <rect width="700" height="260" rx="16" fill="url(#canvasBg)"/>
 
   <!-- Title Pill -->
-  <rect x="230" y="16" width="240" height="30" rx="15" fill="#06231D" filter="url(#tileShadow)"/>
-  <text x="350" y="36" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#E3EF26" letter-spacing="1.2">BEFORE YOU POST, T.H.I.N.K.</text>
+  <rect x="230" y="16" width="240" height="30" rx="15" fill="#6D28D9" filter="url(#tileShadow)"/>
+  <text x="350" y="36" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#FAF7FF" letter-spacing="1.2">BEFORE YOU POST, T.H.I.N.K.</text>
 
-  <!-- Letter T: True (Gradient 1) -->
+  <!-- Letter T: True -->
   <g transform="translate(28, 64)" filter="url(#tileShadow)">
-    <rect width="118" height="172" rx="14" fill="#ffffff" stroke="#E3EF26" stroke-width="2"/>
+    <rect width="118" height="172" rx="14" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="2"/>
     <path d="M0 14 Q0 0 14 0 L104 0 Q118 0 118 14 L118 44 L0 44 Z" fill="url(#gradT)"/>
-    <circle cx="59" cy="44" r="24" fill="url(#gradT)" stroke="#076653" stroke-width="3"/>
-    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#06231D">T</text>
-    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#076653">Is it True?</text>
-    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">Verify facts &amp;</text>
-    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">credible sources</text>
+    <circle cx="59" cy="44" r="24" fill="url(#gradT)" stroke="#FAF7FF" stroke-width="3.5"/>
+    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FAF7FF">T</text>
+    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#6D28D9">Is it True?</text>
+    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">Verify facts &amp;</text>
+    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">credible sources</text>
     <rect x="24" y="152" width="70" height="5" rx="2.5" fill="url(#gradT)"/>
   </g>
 
-  <!-- Letter H: Helpful (Gradient 2) -->
+  <!-- Letter H: Helpful -->
   <g transform="translate(159, 64)" filter="url(#tileShadow)">
-    <rect width="118" height="172" rx="14" fill="#ffffff" stroke="#076653" stroke-width="1.5"/>
+    <rect width="118" height="172" rx="14" fill="#FFFFFF" stroke="#A78BFA" stroke-width="1.5"/>
     <path d="M0 14 Q0 0 14 0 L104 0 Q118 0 118 14 L118 44 L0 44 Z" fill="url(#gradH)"/>
-    <circle cx="59" cy="44" r="24" fill="url(#gradH)" stroke="#FFFDEE" stroke-width="3.5"/>
-    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#06231D">H</text>
-    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#076653">Helpful?</text>
-    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">Does it offer value</text>
-    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">or positive advice?</text>
+    <circle cx="59" cy="44" r="24" fill="url(#gradH)" stroke="#FAF7FF" stroke-width="3.5"/>
+    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FAF7FF">H</text>
+    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#6D28D9">Helpful?</text>
+    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">Does it offer value</text>
+    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">or positive advice?</text>
     <rect x="24" y="152" width="70" height="5" rx="2.5" fill="url(#gradH)"/>
   </g>
 
-  <!-- Letter I: Inspiring (Gradient 3) -->
+  <!-- Letter I: Inspiring -->
   <g transform="translate(290, 64)" filter="url(#tileShadow)">
-    <rect width="118" height="172" rx="14" fill="#ffffff" stroke="#076653" stroke-width="1.5"/>
+    <rect width="118" height="172" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.5"/>
     <path d="M0 14 Q0 0 14 0 L104 0 Q118 0 118 14 L118 44 L0 44 Z" fill="url(#gradI)"/>
-    <circle cx="59" cy="44" r="24" fill="url(#gradI)" stroke="#FFFDEE" stroke-width="3.5"/>
-    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FFFDEE">I</text>
-    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#076653">Inspiring?</text>
-    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">Encourage others</text>
-    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">and build up</text>
+    <circle cx="59" cy="44" r="24" fill="url(#gradI)" stroke="#FAF7FF" stroke-width="3.5"/>
+    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FAF7FF">I</text>
+    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#6D28D9">Inspiring?</text>
+    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">Encourage others</text>
+    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">and build up</text>
     <rect x="24" y="152" width="70" height="5" rx="2.5" fill="url(#gradI)"/>
   </g>
 
-  <!-- Letter N: Necessary (Gradient 4) -->
+  <!-- Letter N: Necessary -->
   <g transform="translate(421, 64)" filter="url(#tileShadow)">
-    <rect width="118" height="172" rx="14" fill="#ffffff" stroke="#0C342C" stroke-width="1.5"/>
+    <rect width="118" height="172" rx="14" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/>
     <path d="M0 14 Q0 0 14 0 L104 0 Q118 0 118 14 L118 44 L0 44 Z" fill="url(#gradN)"/>
-    <circle cx="59" cy="44" r="24" fill="url(#gradN)" stroke="#E2FBCE" stroke-width="3.5"/>
-    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#E3EF26">N</text>
-    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#0C342C">Necessary?</text>
-    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">Avoid clutter &amp;</text>
-    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">unneeded drama</text>
+    <circle cx="59" cy="44" r="24" fill="url(#gradN)" stroke="#C4B5FD" stroke-width="3.5"/>
+    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FAF7FF">N</text>
+    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#4C1D95">Necessary?</text>
+    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">Avoid clutter &amp;</text>
+    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">unneeded drama</text>
     <rect x="24" y="152" width="70" height="5" rx="2.5" fill="url(#gradN)"/>
   </g>
 
-  <!-- Letter K: Kind (Deep Pine Gradient) -->
+  <!-- Letter K: Kind -->
   <g transform="translate(552, 64)" filter="url(#tileShadow)">
-    <rect width="118" height="172" rx="14" fill="#ffffff" stroke="#06231D" stroke-width="1.5"/>
+    <rect width="118" height="172" rx="14" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1.5"/>
     <path d="M0 14 Q0 0 14 0 L104 0 Q118 0 118 14 L118 44 L0 44 Z" fill="url(#gradK)"/>
-    <circle cx="59" cy="44" r="24" fill="url(#gradK)" stroke="#E3EF26" stroke-width="3.5"/>
-    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#E3EF26">K</text>
-    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#06231D">Is it Kind?</text>
-    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">Empathy over hate;</text>
-    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#0C342C">respect feelings</text>
+    <circle cx="59" cy="44" r="24" fill="url(#gradK)" stroke="#C4B5FD" stroke-width="3.5"/>
+    <text x="59" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FAF7FF">K</text>
+    <text x="59" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#4C1D95">Is it Kind?</text>
+    <text x="59" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">Empathy over hate;</text>
+    <text x="59" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#475569">respect feelings</text>
     <rect x="24" y="152" width="70" height="5" rx="2.5" fill="url(#gradK)"/>
   </g>
 </svg>
