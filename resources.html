@@ -1,38 +1,44 @@
+<!-- <!DOCTYPE html> tells the browser this document is written in modern HTML5 -->
 <!DOCTYPE html>
-<!-- <!DOCTYPE html> tells the browser this document is HTML5 -->
+
+<!-- <html lang="en"> is the root container wrapping all code; lang="en" sets the language to English -->
 <html lang="en">
 
-<!-- <head> contains settings and metadata for the webpage -->
+<!-- <head> contains behind-the-scenes settings, metadata, and stylesheet links (not visible on the page) -->
 <head>
+  <!-- <meta charset="UTF-8"> enables standard letters, numbers, and symbols without encoding bugs -->
   <meta charset="UTF-8">
+  <!-- <meta name="viewport"...> makes the webpage scale properly on smartphones and tablets -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Page 3 Title -->
+  <!-- <title> sets the text shown on the browser tab for Page 3 -->
   <title>Resources &amp; Tips | IT 111 Final Project</title>
 
-  <!-- External Stylesheet -->
+  <!-- <link rel="stylesheet"...> connects this HTML page to our external CSS file (style.css) -->
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- <body> contains all visible content -->
+<!-- <body> contains all the visible content on the webpage -->
 <body>
 
-  <!-- ==================== HEADER ==================== -->
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <!-- <header> is an HTML5 semantic tag for the top bar of the website -->
   <header>
+    <!-- .container centers the content; .navbar uses Flexbox to align logo and menu -->
     <div class="container navbar">
-      
+
       <!-- Website Logo / Title -->
       <div class="logo">
         <h1>Digital Citizen Hub</h1>
         <p>IT 111: Introduction to Computing</p>
       </div>
 
-      <!-- Navigation Menu -->
+      <!-- <nav> is an HTML5 semantic tag specifically for navigation menus -->
       <nav aria-label="Main Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="content.html">Learn More</a></li>
-          <!-- class="active" marks "Resources" as active on Page 3 -->
+          <!-- class="active" highlights "Resources" because we are currently on Page 3 -->
           <li><a href="resources.html" class="active">Resources</a></li>
         </ul>
       </nav>
@@ -40,7 +46,8 @@
     </div>
   </header>
 
-  <!-- ==================== MAIN CONTENT ==================== -->
+  <!-- ==================== MAIN CONTENT AREA ==================== -->
+  <!-- <main> is an HTML5 semantic tag wrapping the primary, unique content of this page -->
   <main class="container">
 
     <!-- SUB-BANNER -->
@@ -56,24 +63,29 @@
         <p>A comparison table of safe versus risky online habits:</p>
       </div>
 
-      <!-- .table-box allows horizontal scrolling on tiny screens -->
+      <!-- .table-box allows smooth horizontal scrolling on narrow mobile screens -->
       <div class="table-box">
-        <!-- <table> creates the table grid -->
+        
+        <!-- <table> creates a structured grid of rows and columns -->
         <table>
-          
-          <!-- <thead> holds the column titles -->
+
+          <!-- <thead> groups the top header row of the table -->
           <thead>
+            <!-- <tr> stands for Table Row -->
             <tr>
+              <!-- <th> stands for Table Header cell (bold column title) -->
               <th>Topic</th>
               <th>Recommended (DO)</th>
               <th>Risky Habit (DON'T)</th>
             </tr>
           </thead>
 
-          <!-- <tbody> holds the data rows -->
+          <!-- <tbody> groups the main data rows of the table -->
           <tbody>
             <tr>
+              <!-- <td> stands for Table Data cell -->
               <td><strong>Passwords</strong></td>
+              <!-- <span> is an inline container; .do-text colors "DO:" green, .dont-text colors "DON'T:" red -->
               <td><span class="do-text">DO:</span> Use long, unique passwords and enable 2-factor authentication (2FA).</td>
               <td><span class="dont-text">DON'T:</span> Share your password with friends or use "password123".</td>
             </tr>
@@ -103,18 +115,28 @@
       </div>
     </section>
 
-    <!-- SECTION 2: 5-STEP SAFETY CHECKLIST -->
-    <section class="simple-box">
-      <h3>5-Minute Student Safety Checklist</h3>
-      <p>Simple security steps every college student should do:</p>
-      <br>
-      <ul>
-        <li>✔ <strong>Step 1:</strong> Google your name in an Incognito window to see what is public about you.</li>
-        <li>✔ <strong>Step 2:</strong> Change personal social media accounts to "Friends Only".</li>
-        <li>✔ <strong>Step 3:</strong> Turn on Two-Factor Authentication (2FA) on your Google and social accounts.</li>
-        <li>✔ <strong>Step 4:</strong> Turn off "Precise Geolocation" in your phone's camera settings.</li>
-        <li>✔ <strong>Step 5:</strong> Enable "Tag Review" so you approve any tagged posts before they show on your profile.</li>
-      </ul>
+    <!-- SECTION 2: 5-STEP SAFETY CHECKLIST + ILLUSTRATION -->
+    <!-- .simple-box gives this section a clean white card container; .split-box puts text and image side-by-side -->
+    <section class="simple-box split-box">
+      <div class="split-text">
+        <h3>5-Minute Student Safety Checklist</h3>
+        <p>Simple security steps every college student should do:</p>
+        <!-- <br> adds a blank line space before the list -->
+        <br>
+        <!-- <ul> creates a bulleted list; <li> is each individual item -->
+        <ul>
+          <li>✔ <strong>Step 1:</strong> Google your name in an Incognito window to see what is public about you.</li>
+          <li>✔ <strong>Step 2:</strong> Change personal social media accounts to "Friends Only".</li>
+          <li>✔ <strong>Step 3:</strong> Turn on Two-Factor Authentication (2FA) on your Google and social accounts.</li>
+          <li>✔ <strong>Step 4:</strong> Turn off "Precise Geolocation" in your phone's camera settings.</li>
+          <li>✔ <strong>Step 5:</strong> Enable "Tag Review" so you approve any tagged posts before they show on your profile.</li>
+        </ul>
+      </div>
+
+      <div class="split-image">
+        <!-- <img> displays our social media safety illustration; alt="..." describes it for accessibility -->
+        <img src="images/social-media-safety.svg" alt="Illustration showing 2FA protection, privacy controls, and positive digital footprint">
+      </div>
     </section>
 
     <!-- SECTION 3: CYBERBULLYING PROTOCOL -->
@@ -124,6 +146,7 @@
         <p>Remember the 4 simple emergency steps (S-S-B-R):</p>
       </div>
 
+      <!-- 4-card grid showing emergency actions -->
       <div class="card-grid">
         <div class="card">
           <h4>1. STOP</h4>
@@ -144,27 +167,72 @@
       </div>
     </section>
 
-    <!-- SECTION 4: REFERENCES -->
+    <!-- SECTION 4: PHILIPPINE LAWS ON DIGITAL SAFETY -->
+    <section class="section">
+      <div class="section-title">
+        <h2>Philippine Laws on Digital Safety</h2>
+        <p>Key laws every Filipino student should know to stay safe and responsible online:</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h4>RA 10175 &ndash; Cybercrime Prevention Act</h4>
+          <p>Protects citizens against online identity theft, phishing, hacking, and cyber-libel.</p>
+        </div>
+
+        <div class="card">
+          <h4>RA 10627 &ndash; Anti-Bullying Act</h4>
+          <p>Requires schools to address and prevent cyberbullying among students on social platforms.</p>
+        </div>
+
+        <div class="card">
+          <h4>RA 10173 &ndash; Data Privacy Act</h4>
+          <p>Protects your personal information from being shared or used without your consent.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SELF-CHECK REFLECTION QUESTIONS -->
+    <section class="simple-box">
+      <h3>Self-Check Reflection Questions</h3>
+      <p>Ask yourself these four quick questions to test your social media habits:</p>
+      <br>
+      <ul>
+        <li><strong>Question 1:</strong> Do I check if a post is true before clicking "Share" in group chats?</li>
+        <li><strong>Question 2:</strong> Are all my passwords unique, strong, and protected by 2FA?</li>
+        <li><strong>Question 3:</strong> Do I always ask my friends for permission before posting their photos?</li>
+        <li><strong>Question 4:</strong> Would I feel proud if a future employer saw my public profile today?</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 6: ACADEMIC REFERENCES -->
     <section class="simple-box">
       <h3>Academic References</h3>
       <p>Credible sources referenced for this project:</p>
       <br>
+      <!-- <ol> creates an Ordered (numbered: 1, 2, 3, 4) list for formal citations -->
       <ol>
-        <li><strong>Ribble, M. (2015).</strong> <em>Digital Citizenship in Schools (3rd ed.)</em>. International Society for Technology in Education (ISTE).</li>
-        <li><strong>Common Sense Education. (2023).</strong> <em>Digital Citizenship Curriculum for Students</em>. Common Sense Media.</li>
-        <li><strong>UNESCO. (2021).</strong> <em>Media and Information Literacy Guidelines</em>. UNESCO Digital Library.</li>
-        <li><strong>Department of Information and Communications Technology (DICT). (2022).</strong> <em>Cybersecurity Awareness Guide for Students</em>. Republic of the Philippines.</li>
+        <!-- <em> italicizes book and curriculum titles; <a> links to the official source in a new tab -->
+        <li><strong>Ribble, M. (2015).</strong> <em>Digital Citizenship in Schools: Nine Elements All Students Should Know (3rd ed.)</em>. International Society for Technology in Education (ISTE). <a href="https://www.iste.org" target="_blank" rel="noopener noreferrer">https://www.iste.org</a></li>
+        <li><strong>Common Sense Education.</strong> <em>Digital Citizenship Curriculum</em>. Common Sense Media. <a href="https://www.commonsense.org/education/digital-citizenship" target="_blank" rel="noopener noreferrer">https://www.commonsense.org/education/digital-citizenship</a></li>
+        <li><strong>UNESCO. (2021).</strong> <em>Media and Information Literate Citizens: Think Critically, Click Wisely!</em> UNESCO Digital Library. <a href="https://unesdoc.unesco.org" target="_blank" rel="noopener noreferrer">https://unesdoc.unesco.org</a></li>
+        <li><strong>Department of Information and Communications Technology (DICT).</strong> <em>Cybersecurity Awareness and National Cybersecurity Resources</em>. Republic of the Philippines. <a href="https://dict.gov.ph" target="_blank" rel="noopener noreferrer">https://dict.gov.ph</a></li>
+        <li><strong>Caulfield, M. (2019).</strong> <em>SIFT (The Four Moves)</em>. Hapgood. <a href="https://hapgood.us/2019/06/19/sift-the-four-moves/" target="_blank" rel="noopener noreferrer">https://hapgood.us/2019/06/19/sift-the-four-moves/</a></li>
+        <li><strong>Republic of the Philippines. (2012).</strong> <em>Republic Act No. 10175: Cybercrime Prevention Act of 2012</em>. Official Gazette of the Republic of the Philippines. <a href="https://www.officialgazette.gov.ph" target="_blank" rel="noopener noreferrer">https://www.officialgazette.gov.ph</a></li>
+        <li><strong>Republic of the Philippines. (2013).</strong> <em>Republic Act No. 10627: Anti-Bullying Act of 2013</em>. Official Gazette of the Republic of the Philippines. <a href="https://www.officialgazette.gov.ph" target="_blank" rel="noopener noreferrer">https://www.officialgazette.gov.ph</a></li>
+        <li><strong>Republic of the Philippines. (2012).</strong> <em>Republic Act No. 10173: Data Privacy Act of 2012</em>. National Privacy Commission. <a href="https://privacy.gov.ph" target="_blank" rel="noopener noreferrer">https://privacy.gov.ph</a></li>
       </ol>
     </section>
 
   </main>
 
   <!-- ==================== FOOTER ==================== -->
+  <!-- <footer> is an HTML5 semantic tag for the bottom credits and project info -->
   <footer>
     <div class="container">
-      <p><strong>IT 111 – Introduction to Computing</strong></p>
+      <p><strong>IT 111 – Introduction to Computing (Final Project)</strong></p>
       <p>Topic 11: Digital Citizenship and Responsible Social Media Use</p>
-      <p>Developed by: Jashen Padilla, Westly Malaguit, Gonzaga, Anana, Camilotes, Villaren | Section: BSIT 1-K</p>
+      <p>Developed by: Archie Villaren, Jake Añana, Jashen Padilla, Joshua Camilotes, Westly Cañon, Zena Lester Gonzaga | Section: BSIT 1-K</p>
     </div>
   </footer>
 

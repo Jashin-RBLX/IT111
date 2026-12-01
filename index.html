@@ -1,40 +1,46 @@
+<!-- <!DOCTYPE html> tells the browser this document is written in modern HTML5 -->
 <!DOCTYPE html>
-<!-- <!DOCTYPE html> tells the browser this document is HTML5 -->
+
+<!-- <html lang="en"> is the root container wrapping all code; lang="en" sets the language to English -->
 <html lang="en">
 
-<!-- <head> contains settings and metadata for the webpage -->
+<!-- <head> contains behind-the-scenes settings, metadata, and stylesheet links (not visible on the page) -->
 <head>
-  <!-- <meta charset="UTF-8"> enables standard letters and symbols -->
+  <!-- <meta charset="UTF-8"> enables standard letters, numbers, and symbols without encoding bugs -->
   <meta charset="UTF-8">
 
-  <!-- <meta name="viewport"...> makes the webpage scale properly on mobile phones -->
+  <!-- <meta name="viewport"...> makes the webpage scale properly on smartphones and tablets -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- <title> is the title displayed on the browser tab -->
-  <title>Digital Citizenship 101 | IT 111 Final Project</title>
+  <!-- <title> sets the text shown on the browser tab -->
+  <title>Digital Citizenship | IT 111 Final Project</title>
 
-  <!-- <link rel="stylesheet"...> links our external stylesheet (style.css) -->
+  <!-- <link rel="stylesheet"...> connects this HTML page to our external CSS file (style.css) -->
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- <body> contains all visible content on the webpage -->
+<!-- <body> contains all the visible content on the webpage -->
 <body>
 
-  <!-- ==================== HEADER ==================== -->
-  <!-- <header> is the top section holding the logo and navigation menu -->
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <!-- <header> is an HTML5 semantic tag for the top bar of the website -->
   <header>
+    <!-- .container centers the content; .navbar uses Flexbox to put the title on the left and menu on the right -->
     <div class="container navbar">
-      
+
       <!-- Website Logo / Title -->
       <div class="logo">
+        <!-- <h1> is the main, most important heading on the page -->
         <h1>Digital Citizen Hub</h1>
+        <!-- <p> is a paragraph tag used here for the course subtitle -->
         <p>IT 111: Introduction to Computing</p>
       </div>
 
-      <!-- Navigation Bar -->
+      <!-- <nav> is an HTML5 semantic tag specifically for navigation menus -->
       <nav aria-label="Main Navigation">
+        <!-- <ul> creates an Unordered List for the menu links -->
         <ul>
-          <!-- class="active" marks the current page so it turns blue -->
+          <!-- <li> is a List Item; <a> is an Anchor (link) tag; class="active" highlights the current page -->
           <li><a href="index.html" class="active">Home</a></li>
           <li><a href="content.html">Learn More</a></li>
           <li><a href="resources.html">Resources</a></li>
@@ -44,41 +50,55 @@
     </div>
   </header>
 
-  <!-- ==================== MAIN CONTENT ==================== -->
+  <!-- ==================== MAIN CONTENT AREA ==================== -->
+  <!-- <main> is an HTML5 semantic tag wrapping the primary, unique content of this page -->
   <main class="container">
 
-    <!-- WELCOME BANNER -->
-    <!-- .banner is a simple soft-blue box with rounded corners -->
-    <section class="banner">
-      <h2>Welcome to Digital Citizenship 101</h2>
-      <p>
-        Learn how to navigate social media safely, respectfully, and responsibly as a college student.
-      </p>
-      <!-- Clickable navigation buttons -->
-      <a href="content.html" class="btn btn-blue">Start Learning</a>
-      <a href="resources.html" class="btn btn-blue">Safety Tips &amp; Table</a>
+    <!-- WELCOME HERO BANNER (Text on Left, Illustration on Right) -->
+    <!-- .banner styles the sage-green box; .hero-banner puts text and image side-by-side -->
+    <section class="banner hero-banner">
+      <div class="hero-text">
+        <!-- <h2> is a level-2 heading for major section titles -->
+        <h2>Welcome to Digital Citizenship</h2>
+        <p>
+          Learn how to navigate social media safely, respectfully, and responsibly as a college student.
+        </p>
+        <!-- Clickable links styled as green and outlined buttons -->
+        <a href="content.html" class="btn btn-blue">Start Learning</a>
+        <a href="resources.html" class="btn btn-outline">Safety Tips &amp; Table</a>
+      </div>
+
+      <div class="hero-image">
+        <!-- <img> embeds our offline SVG illustration; alt="..." describes it for accessibility -->
+        <img src="images/hero-digital-citizen.svg" alt="Illustration of a student practicing safe and responsible digital citizenship">
+      </div>
     </section>
 
     <!-- SECTION 1: WHAT IS DIGITAL CITIZENSHIP? -->
     <section class="section">
+      <!-- .section-title centers the heading and subtitle -->
       <div class="section-title">
         <h2>What is Digital Citizenship?</h2>
         <p>Using technology, social media, and the internet with good ethics and safety.</p>
       </div>
 
-      <!-- 3 Simple Feature Cards -->
+      <!-- .card-grid uses Flexbox with flex-wrap to arrange cards side-by-side -->
       <div class="card-grid">
         
+        <!-- Card 1 -->
         <div class="card">
+          <!-- <h3> is a level-3 heading for individual card titles -->
           <h3>1. Online Respect</h3>
           <p>Treating everyone with kindness, avoiding cyberbullying, and not starting online fights.</p>
         </div>
 
+        <!-- Card 2 -->
         <div class="card">
           <h3>2. Account Privacy</h3>
           <p>Protecting your personal information, passwords, and private photos from strangers.</p>
         </div>
 
+        <!-- Card 3 -->
         <div class="card">
           <h3>3. Fact Checking</h3>
           <p>Thinking critically before sharing viral posts, fake news, or unverified rumors.</p>
@@ -94,19 +114,22 @@
         <p>What our group project aims to accomplish:</p>
       </div>
 
-      <!-- 3 Objective Cards -->
       <div class="card-grid">
         
+        <!-- Objective Card 1 -->
         <div class="card">
+          <!-- <h4> is a level-4 heading -->
           <h4>Objective 1: Awareness</h4>
           <p>Help students understand that online posts form a permanent digital footprint.</p>
         </div>
 
+        <!-- Objective Card 2 -->
         <div class="card">
           <h4>Objective 2: Netiquette</h4>
           <p>Promote positive social media manners and civil communication in online spaces.</p>
         </div>
 
+        <!-- Objective Card 3 -->
         <div class="card">
           <h4>Objective 3: Web Skills</h4>
           <p>Demonstrate foundational HTML5 and external CSS3 styling without using complex frameworks.</p>
@@ -115,15 +138,52 @@
       </div>
     </section>
 
+    <!-- SECTION 3: ACTIVE VS. PASSIVE DIGITAL FOOTPRINT -->
+    <section class="section">
+      <div class="section-title">
+        <h2>Active vs. Passive Digital Footprint</h2>
+        <p>Understanding the two ways your online trail is created every day:</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Active Footprint (Intentional)</h3>
+          <p>
+            Data you deliberately share yourself—such as social media posts, photos, comments, tweets, and online form submissions.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Passive Footprint (Automatic)</h3>
+          <p>
+            Data collected quietly in the background—such as website cookies, IP addresses, search history, and app location tracking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: STUDENT DIGITAL CITIZEN PLEDGE -->
+    <section class="simple-box">
+      <h3>The Student Digital Citizen Pledge</h3>
+      <p>Three simple daily commitments every responsible student can follow:</p>
+      <br>
+      <ul>
+        <li>✔ <strong>Be Kind Online:</strong> I will think before commenting and treat others with respect.</li>
+        <li>✔ <strong>Verify Before Sharing:</strong> I will double-check news and rumors before forwarding them to friends.</li>
+        <li>✔ <strong>Guard My Privacy:</strong> I will protect my passwords and think carefully about what I post publicly.</li>
+      </ul>
+    </section>
+
   </main>
 
   <!-- ==================== FOOTER ==================== -->
-  <!-- <footer> contains course information and team members -->
+  <!-- <footer> is an HTML5 semantic tag for the bottom credits and project info -->
   <footer>
     <div class="container">
+      <!-- <strong> emphasizes important text in bold -->
       <p><strong>IT 111 – Introduction to Computing (Final Project)</strong></p>
       <p>Topic 11: Digital Citizenship and Responsible Social Media Use</p>
-      <p>Developed by: Jashen Padilla, Westly Malaguit, Gonzaga, Anana, Camilotes, Villaren | Section: BSIT 1-K</p>
+      <p>Developed by: Archie Villaren, Jake Añana, Jashen Padilla, Joshua Camilotes, Westly Cañon, Zena Lester Gonzaga | Section: BSIT 1-K</p>
     </div>
   </footer>
 
